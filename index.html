@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Test de positionnement — Anglais (Adulte)</title>
+  <style>
+    :root{--bg:#f7fafc;--card:#ffffff;--accent:#0ea5a4;--text:#0f172a}
+    body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:0;background:var(--bg);color:var(--text)}
+    header{background:linear-gradient(90deg,#e6fffa,#eef2ff);padding:18px 20px;display:flex;gap:12px;align-items:center}
+    .logo{width:64px;height:64px;background:#fff;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700}
+    .container{max-width:900px;margin:20px auto;padding:18px}
+    .card{background:var(--card);border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06);padding:18px}
+    h1{margin:0;font-size:20px}
+    p.lead{color:#334155;margin:8px 0 16px}
+    form .q{margin:14px 0;padding:12px;border-radius:8px;background:#fbfdff}
+    label{display:block;margin:6px 0}
+    .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    button{background:var(--accent);color:#fff;border:0;padding:10px 14px;border-radius:8px;cursor:pointer}
+    button.ghost{background:transparent;color:var(--accent);border:1px solid #cdeaea}
+    #result{margin-top:14px;padding:12px;border-radius:8px;background:#fcfff9}
+    .recommend{margin-top:8px;background:#fff3f0;padding:10px;border-radius:8px}
+    textarea{width:100%;min-height:80px;padding:8px;border-radius:6px}
+    @media (max-width:600px){header{flex-direction:column;align-items:flex-start}.logo{width:48px;height:48px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">LOGO</div>
+    <div>
+      <h1>Test de positionnement — Anglais </h1>
+      <p class="lead">Test interactif court pour évaluer le niveau (Débutant / Faux-débutant / Intermédiaire). Remplissez et cliquez sur <strong>Corriger</strong>.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <form id="testForm">
+        <h2>PARTIE 1 — Compréhension / Vocabulaire (10 pts)</h2>
+
+        <div class="q">
+          <label>1) Comment dit-on “Bonjour” en anglais ?</label>
+          <label><input type="radio" name="q1" value="a"> Good morning</label>
+          <label><input type="radio" name="q1" value="b"> Good night</label>
+          <label><input type="radio" name="q1" value="c"> Goodbye</label>
+        </div>
+
+        <div class="q">
+          <label>2) Traduisez : “Thank you”</label>
+          <label><input type="radio" name="q2" value="a"> S'il vous plaît</label>
+          <label><input type="radio" name="q2" value="b"> Merci</label>
+          <label><input type="radio" name="q2" value="c"> Bonjour</label>
+        </div>
+
+        <div class="q">
+          <label>3) Quel mot signifie “manger” ?</label>
+          <label><input type="radio" name="q3" value="a"> To drink</label>
+          <label><input type="radio" name="q3" value="b"> To eat</label>
+          <label><input type="radio" name="q3" value="c"> To sleep</label>
+        </div>
+
+        <div class="q">
+          <label>4) Complétez : “My name ___ Awa”</label>
+          <label><input type="radio" name="q4" value="a"> is</label>
+          <label><input type="radio" name="q4" value="b"> are</label>
+          <label><input type="radio" name="q4" value="c"> am</label>
+        </div>
+
+        <div class="q">
+          <label>5) Lequel veut dire “travailler” ?</label>
+          <label><input type="radio" name="q5" value="a"> To work</label>
+          <label><input type="radio" name="q5" value="b"> To walk</label>
+          <label><input type="radio" name="q5" value="c"> To talk</label>
+        </div>
+
+        <h2>PARTIE 2 — Grammaire de base (10 pts)</h2>
+
+        <div class="q">
+          <label>6) Choisissez la bonne phrase :</label>
+          <label><input type="radio" name="q6" value="a"> I is happy</label>
+          <label><input type="radio" name="q6" value="b"> I am happy</label>
+          <label><input type="radio" name="q6" value="c"> I are happy</label>
+        </div>
+
+        <div class="q">
+          <label>7) Complétez : “She ___ a teacher.”</label>
+          <label><input type="radio" name="q7" value="a"> am</label>
+          <label><input type="radio" name="q7" value="b"> are</label>
+          <label><input type="radio" name="q7" value="c"> is</label>
+        </div>
+
+        <div class="q">
+          <label>8) Quel est le pluriel de “book” ?</label>
+          <label><input type="radio" name="q8" value="a"> books</label>
+          <label><input type="radio" name="q8" value="b"> bookes</label>
+          <label><input type="radio" name="q8" value="c"> book's</label>
+        </div>
+
+        <div class="q">
+          <label>9) Traduisez : “I don’t understand.”</label>
+          <label><input type="radio" name="q9" value="a"> Je comprends</label>
+          <label><input type="radio" name="q9" value="b"> Je ne comprends pas</label>
+          <label><input type="radio" name="q9" value="c"> Je suis occupée</label>
+        </div>
+
+        <div class="q">
+          <label>10) Complétez : “Where ___ you live?”</label>
+          <label><input type="radio" name="q10" value="a"> do</label>
+          <label><input type="radio" name="q10" value="b"> does</label>
+          <label><input type="radio" name="q10" value="c"> are</label>
+        </div>
+
+        <h2>PARTIE 3 — Compréhension situationnelle (5 pts)</h2>
+
+        <div class="q">
+          <label>11) Si quelqu’un vous dit : “How are you?”, vous répondez :</label>
+          <label><input type="radio" name="q11" value="a"> I am fine, thank you</label>
+          <label><input type="radio" name="q11" value="b"> I am from Senegal</label>
+          <label><input type="radio" name="q11" value="c"> I am Awa</label>
+        </div>
+
+        <div class="q">
+          <label>12) Traduisez : “Can you help me?”</label>
+          <label><input type="radio" name="q12" value="a"> Pouvez-vous m'aider ?</label>
+          <label><input type="radio" name="q12" value="b"> Où habitez-vous ?</label>
+          <label><input type="radio" name="q12" value="c"> Puis-je entrer ?</label>
+        </div>
+
+        <div class="q">
+          <label>13) Vous êtes au marché : “How much is it?” veut dire :</label>
+          <label><input type="radio" name="q13" value="a"> Où allez-vous ?</label>
+          <label><input type="radio" name="q13" value="b"> Combien ça coûte ?</label>
+          <label><input type="radio" name="q13" value="c"> Je veux acheter ça</label>
+        </div>
+
+        <h2>PARTIE 4 — Expression écrite (5 pts)</h2>
+        <p>14) Écrivez 3 phrases simples pour vous présenter en anglais (prénom, âge, lieu) :</p>
+        <textarea name="q14" id="q14" placeholder="Ex: My name is Awa. I am 30 years old. I live in Dakar."></textarea>
+
+        <div class="actions">
+          <button type="button" id="gradeBtn">Corriger</button>
+          <button type="button" id="printBtn" class="ghost">Télécharger/Réserver en PDF</button>
+          <button type="button" id="resetBtn" class="ghost">Réinitialiser</button>
+        </div>
+
+        <div id="result" hidden>
+          <h3>Résultat</h3>
+          <p id="scoreLine"></p>
+          <div id="levelLine"></div>
+          <div class="recommend" id="reco"></div>
+        </div>
+
+
+      </form>
+    </div>
+  </main>
+
+  <script>
+    const answers = {
+      q1: 'a', q2: 'b', q3: 'b', q4: 'a', q5: 'a',
+      q6: 'b', q7: 'c', q8: 'a', q9: 'b', q10: 'a',
+      q11: 'a', q12: 'a', q13: 'b'
+    };
+
+    // point allocation based on sections: part1=10 (2 pts each), part2=10 (2 pts each), part3=5 (2,2,1), part4=5 (auto-check)
+    const gradeBtn = document.getElementById('gradeBtn');
+    const resultDiv = document.getElementById('result');
+    const scoreLine = document.getElementById('scoreLine');
+    const levelLine = document.getElementById('levelLine');
+    const reco = document.getElementById('reco');
+    const printBtn = document.getElementById('printBtn');
+    const resetBtn = document.getElementById('resetBtn');
+
+    gradeBtn.addEventListener('click', ()=>{
+      let score = 0;
+      // part1
+      for(let i=1;i<=5;i++){
+        const el = document.querySelector('input[name="q'+i+'"]:checked');
+        if(el && el.value === answers['q'+i]) score += 2; // each 2 pts
+      }
+      // part2
+      for(let i=6;i<=10;i++){
+        const el = document.querySelector('input[name="q'+i+'"]:checked');
+        if(el && el.value === answers['q'+i]) score += 2; // each 2 pts
+      }
+      // part3: q11 (2 pts), q12 (2 pts), q13 (1 pt)
+      const q11 = document.querySelector('input[name="q11"]:checked');
+      if(q11 && q11.value === answers.q11) score += 2;
+      const q12 = document.querySelector('input[name="q12"]:checked');
+      if(q12 && q12.value === answers.q12) score += 2;
+      const q13 = document.querySelector('input[name="q13"]:checked');
+      if(q13 && q13.value === answers.q13) score += 1;
+
+      // part4 simple auto-check: look for key phrases
+      const text = (document.getElementById('q14').value || '').toLowerCase();
+      let part4score = 0;
+      if(text.includes('my name') || text.includes("i'm") || text.includes("i am")) part4score += 2; // name
+      if(text.match(/\d{1,2} ?years?|years? old/)) part4score += 2; // age
+      if(text.includes('i live') || text.includes('i am from') || text.includes('live in')) part4score += 1; // place
+      // cap at 5
+      if(part4score>5) part4score = 5;
+      score += part4score;
+
+      // score max 30
+      if(score>30) score = 30;
+      // show results
+      resultDiv.hidden = false;
+      scoreLine.textContent = `Score: ${score} / 30`;
+
+      let level = '';
+      if(score <= 10) level = 'Débutant';
+      else if(score <= 20) level = 'Faux-débutant';
+      else level = 'Intermédiaire';
+      levelLine.innerHTML = `<strong>Niveau estimé :</strong> ${level}`;
+
+      // recommendations
+      let recommendations = '';
+      if(level === 'Débutant'){
+        recommendations = `Vous êtes au niveau Débutant. Recommandation : commencer par le module <em>Fondamentaux</em> — alphabet, salutations, verbes de base (to be, to have), expressions courantes, commandes simples en classe. Activités : jeux de rôle au marché, exercices d'écoute et répétition.`;
+      } else if(level === 'Faux-débutant'){
+        recommendations = `Vous êtes Faux-débutant. Recommandation : renforcer la grammaire de base (présent simple, questions), vocabulaire quotidien (maison, travail, santé), et pratiquer l'expression orale guidée. Activités : dialogues, exercices de compréhension orale simples.`;
+      } else {
+        recommendations = `Vous êtes Intermédiaire. Recommandation : travailler la fluidité, le vocabulaire fonctionnel (travail, démarches administratives), et l'écoute active. Activités : conversations thématiques, lectures courtes et rédaction de messages.`;
+      }
+
+      // personalised micro-plan
+      let micro = `\n\nPlan d'action immédiat :\n- 4 sessions de 45 min par semaine pendant 4 semaines;\n- Focalisez-vous sur l'oral (répétition) et 20 mots nouveaux/semaine;\n- Exercices: 10 min d'écoute + 10 min d'écriture par jour.`;
+
+      reco.innerHTML = `<strong>Recommandations :</strong><br>${recommendations}<pre style="white-space:pre-wrap;margin-top:8px">${micro}</pre>`;
+
+      // store results in localStorage for download if needed
+      const resultData = {score, level, recommendations, date: new Date().toLocaleString(), answersSaved: {}};
+      localStorage.setItem('lastEnglishPlacement', JSON.stringify(resultData));
+    });
+
+    printBtn.addEventListener('click', ()=>{
+      // simple print of page (user can choose "Save as PDF")
+      window.print();
+    });
+
+    resetBtn.addEventListener('click', ()=>{
+      document.getElementById('testForm').reset();
+      document.getElementById('q14').value = '';
+      resultDiv.hidden = true;
+    });
+  </script>
+</body>
+</html>
